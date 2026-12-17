@@ -50,7 +50,7 @@ incident-pulse/
 
 ### 1. Clone the repository
 ```bash
-git clone [https://github.com/saiharshinipowdala/incident-pulse.git](https://github.com/saiharshinipowdala/incident-pulse.git)
+git clone https://github.com/saiharshinipowdala/incident-pulse.git
 cd incident-pulse
 ```
 
