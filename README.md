@@ -38,7 +38,6 @@ incident-pulse/
     │   └── ...            # React components & styles
     ├── public/
     └── package.json       # Frontend dependencies & Vite scripts
-
 ```
 
 ## Setup & Installation Instructions
@@ -50,7 +49,7 @@ incident-pulse/
 
 ### 1. Clone the repository
 ```bash
-git clone https://github.com/saiharshinipowdala/incident-pulse.git
+git clone [https://github.com/saiharshinipowdala/incident-pulse.git](https://github.com/saiharshinipowdala/incident-pulse.git)
 cd incident-pulse
 ```
 
