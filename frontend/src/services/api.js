@@ -1,7 +1,7 @@
 import axios from 'axios';
 
 const API = axios.create({
-  baseURL: 'http://localhost:5000/api',
+  baseURL: 'https://incident-pulse-9sm0.onrender.com/api',
 });
 
 export const fetchIncidents = (params) => API.get('/incidents', { params });
